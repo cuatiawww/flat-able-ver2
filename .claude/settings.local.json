@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "Bash(php -v:*)",
+      "Bash(composer:*)",
+      "Bash(timeout 5 echo:*)",
+      "Bash(php -m:*)",
+      "Bash(php yii migrate/up:*)",
+      "Bash(psql:*)",
+      "Bash(createdb:*)",
+      "Bash(set PGPASSWORD=yosua763:*)",
+      "Bash(cat:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
